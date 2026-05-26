@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>경제학 기초: 수요 곡선과 공급 곡선</title>
+    <style>
+        :root {
+            --primary-color: #2c3e50;
+            --demand-color: #e74c3c;
+            --supply-color: #3498db;
+            --bg-color: #f8f9fa;
+            --text-color: #333;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: var(--text-color);
+            background-color: var(--bg-color);
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 20px;
+            background: #fff;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            border-radius: 8px;
+        }
+
+        header {
+            text-align: center;
+            border-bottom: 3px solid var(--primary-color);
+            padding-bottom: 20px;
+            margin-bottom: 40px;
+        }
+
+        header h1 {
+            color: var(--primary-color);
+            margin: 0;
+            font-size: 2.5rem;
+        }
+
+        header p {
+            color: #666;
+            font-size: 1.1rem;
+            margin-top: 10px;
+        }
+
+        h2 {
+            color: var(--primary-color);
+            border-left: 5px solid var(--primary-color);
+            padding-left: 10px;
+            margin-top: 40px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+            align-items: center;
+        }
+
+        @media (max-width: 768px) {
+            .grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .highlight-box {
+            background-color: #f0f4f8;
+            border-left: 5px solid #2980b9;
+            padding: 15px;
+            border-radius: 4px;
+            margin: 15px 0;
+        }
+
+        .demand-box {
+            border-left-color: var(--demand-color);
+            background-color: #fdf2f2;
+        }
+
+        .supply-box {
+            border-left-color: var(--supply-color);
+            background-color: #eef7fc;
+        }
+
+        .graph-container {
+            text-align: center;
+            background: #fff;
+            padding: 10px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+        }
+
+        svg {
+            max-width: 100%;
+            height: auto;
+        }
+
+        .summary-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+
+        .summary-table th, .summary-table td {
+            border: 1px solid #ddd;
+            padding: 12px;
+            text-align: center;
+        }
+
+        .summary-table th {
+            background-color: var(--primary-color);
+            color: white;
+        }
+
+        .summary-table tr:nth-child(even) {
+            background-color: #f2f2f2;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <h1>수요 곡선과 공급 곡선의 이해</h1>
+        <p>시장 경제의 가장 핵심적인 작동 원리, 가격은 어떻게 결정될까?</p>
+    </header>
+
+    <section>
+        <h2>1. 수요 곡선 (Demand Curve)</h2>
+        <div class="grid">
+            <div>
+                <p><strong>수요(Demand)</strong>란 소비자가 특정 가격에서 어떤 상품을 구매하고자 하는 욕구를 말합니다.</p>
+                <div class="highlight-box demand-box">
+                    <strong>💡 수요의 법칙 (Law of Demand)</strong><br>
+                    다른 모든 조건이 일정할 때, 상품의 <strong>가격이 오르면 수요량은 감소</strong>하고, <strong>가격이 내리면 수요량은 증가</strong>합니다. (역의 관계)
+                </div>
+                <ul>
+                    <li><strong>기본 특징:</strong> 우하향(Downward-sloping)하는 모양을 가집니다.</li>
+                    <li><strong>이유:</strong> 값이 비싸지면 대체재를 찾거나 소비를 줄이기 때문입니다.</li>
+                </ul>
+            </div>
+            <div class="graph-container">
+                <svg width="350" height="300" viewBox="0 0 350 300">
+                    <line x1="50" y1="30" x2="50" y2="250" stroke="#333" stroke-width="2"/>
+                    <line x1="50" y1="250" x2="320" y2="250" stroke="#333" stroke-width="2"/>
+                    <text x="25" y="40" font-size="14" font-weight="bold">가격 (P)</text>
+                    <text x="280" y="275" font-size="14" font-weight="bold">수량 (Q)</text>
+                    <line x1="80" y1="60" x2="290" y2="220" stroke="#e74c3c" stroke-width="4"/>
+                    <text x="280" y="210" fill="#e74c3c" font-weight="bold" font-size="16">D</text>
+                </svg>
+                <p style="font-size: 0.9rem; color: #666; margin: 0;">[수요 곡선: 가격과 수량이 반대로 움직임]</p>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <h2>2. 공급 곡선 (Supply Curve)</h2>
+        <div class="grid">
+            <div>
+                <p><strong>공급(Supply)</strong>이란 생산자가 특정 가격에서 어떤 상품을 판매하고자 하는 욕구를 말합니다.</p>
+                <div class="highlight-box supply-box">
+                    <strong>💡 공급의 법칙 (Law of Supply)</strong><br>
+                    다른 모든 조건이 일정할 때, 상품의 <strong>가격이 오르면 공급량은 증가</strong>하고, <strong>가격이 내리면 공급량은 감소</strong>합니다. (정의 관계)
+                </div>
+                <ul>
+                    <li><strong>기본 특징:</strong> 우상향(Upward-sloping)하는 모양을 가집니다.</li>
+                    <li><strong>이유:</strong> 가격이 오를수록 생산자의 이윤이 커져 더 많이 팔고 싶어 하기 때문입니다.</li>
+                </ul>
+            </div>
+            <div class="graph-container">
+                <svg width="350" height="300" viewBox="0 0 350 300">
+                    <line x1="50" y1="30" x2="50" y2="250" stroke="#333" stroke-width="2"/>
+                    <line x1="50" y1="250" x2="320" y2="250" stroke="#333" stroke-width="2"/>
+                    <text x="25" y="40" font-size="14" font-weight="bold">가격 (P)</text>
+                    <text x="280" y="275" font-size="14" font-weight="bold">수량 (Q)</text>
+                    <line x1="80" y1="220" x2="290" y2="60" stroke="#3498db" stroke-width="4"/>
+                    <text x="280" y="80" fill="#3498db" font-weight="bold" font-size="16">S</text>
+                </svg>
+                <p style="font-size: 0.9rem; color: #666; margin: 0;">[공급 곡선: 가격과 수량이 같은 방향으로 움직임]</p>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <h2>3. 시장의 균형 (Market Equilibrium)</h2>
+        <p>시장에서 수요 곡선과 공급 곡선이 만나는 지점에서 **균형 가격(Equilibrium Price)**과 **균형 거래량**이 결정됩니다.</p>
+        
+        <div class="grid">
+            <div class="graph-container">
+                <svg width="350" height="300" viewBox="0 0 350 300">
+                    <line x1="50" y1="30" x2="50" y2="250" stroke="#333" stroke-width="2"/>
+                    <line x1="50" y1="250" x2="320" y2="250" stroke="#333" stroke-width="2"/>
+                    <text x="25" y="40" font-size="14" font-weight="bold">가격 (P)</text>
+                    <text x="280" y="275" font-size="14" font-weight="bold">수량 (Q)</text>
+                    <line x1="80" y1="60" x2="290" y2="220" stroke="#e74c3c" stroke-width="3"/>
+                    <line x1="80" y1="220" x2="290" y2="60" stroke="#3498db" stroke-width="3"/>
+                    <line x1="50" y1="140" x2="185" y2="140" stroke="#7f8c8d" stroke-dasharray="4"/>
+                    <line x1="185" y1="140" x2="185" y2="250" stroke="#7f8c8d" stroke-dasharray="4"/>
+                    <circle cx="185" cy="140" r="5" fill="#2c3e50"/>
+                    <text x="195" y="135" font-weight="bold" font-size="14">E (균형)</text>
+                    <text x="15" y="145" font-weight="bold" fill="#2c3e50">P*</text>
+                    <text x="180" y="268" font-weight="bold" fill="#2c3e50">Q*</text>
+                </svg>
+            </div>
+            <div>
+                <h4>초과 공급과 초과 수요</h4>
+                <ul>
+                    <li><strong>초과 공급:</strong> 가격이 균형 가격($P^*$)보다 높으면, 팔려는 사람은 많고 살 사람은 적어 공급 과잉이 발생합니다. → 가격 하락 압박</li>
+                    <li><strong>초과 수요:</strong> 가격이 균형 가격($P^*$)보다 낮으면, 살려는 사람은 많고 팔 사람은 적어 물량 부족이 발생합니다. → 가격 상승 압박</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <h2>4. 핵심 요약 테이블</h2>
+        <table class="summary-table">
+            <thead>
+                <tr>
+                    <th>구분</th>
+                    <th>수요 (Demand)</th>
+                    <th>공급 (Supply)</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>주체</strong></td>
+                    <td>소비자 (가계)</td>
+                    <td>생산자 (기업)</td>
+                </tr>
+                <tr>
+                    <td><strong>법칙</strong></td>
+                    <td>가격 ↑ ⇒ 수요량 ↓</td>
+                    <td>가격 ↑ ⇒ 공급량 ↑</td>
+                </tr>
+                <tr>
+                    <td><strong>기억하기</strong></td>
+                    <td>비싸면 안 산다! (우하향)</td>
+                    <td>비싸면 더 판다! (우상향)</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+</div>
+
+</body>
+</html>
